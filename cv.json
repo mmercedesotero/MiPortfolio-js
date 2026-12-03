@@ -5,7 +5,7 @@
     "image": "/IMG_7596.jpeg",
     "email": "mmercedesotero05@gmail.com",
     "phone": "+541123299056",
-    "url": "https://mmercedesotero.github.io/",
+    "url": "https://mi-portfolio-js.vercel.app",
     "summary": "Soy estudiante de tercer año de Ingeniería en Sistemas de Información en la UTN, con una sólida formación en informática y un gran interés por el análisis, diseño y desarrollo de software. Me apasiona comprender los problemas desde una mirada integral, analizar requerimientos y participar en la construcción de soluciones tecnológicas que aporten valor. Además de la programación, disfruto especialmente las etapas de modelado, arquitectura y diseño de sistemas.",
     "location": {
       "address": "Buenos Aires",
@@ -186,6 +186,42 @@
       ]
     },
     {
+      "name": "Tierra Calma · Web de cosmética",
+      "isActive": false,
+      "description": "Proyecto personal con una marca ficticia: sitio de cosmética natural con ingredientes interactivos, armado de rutina según el tipo de piel y preguntas frecuentes. Adaptado a celular.",
+      "highlights": [
+        "Astro",
+        "TypeScript",
+        "CSS",
+        "Responsive"
+      ],
+      "links": [
+        {
+          "label": "Ver la web",
+          "url": "https://pagina-cosmetica.vercel.app",
+          "type": "live"
+        }
+      ]
+    },
+    {
+      "name": "Estudio Vano · Web de arquitectura e interiorismo",
+      "isActive": false,
+      "description": "Proyecto personal con un estudio ficticio: galería de obras con filtros por tipo y material, fichas de cada proyecto y contacto. Adaptado a celular.",
+      "highlights": [
+        "Astro",
+        "TypeScript",
+        "CSS",
+        "Responsive"
+      ],
+      "links": [
+        {
+          "label": "Ver la web",
+          "url": "https://pagina-arquitectura-interiorismo.vercel.app",
+          "type": "live"
+        }
+      ]
+    },
+    {
       "name": "Plataforma de donaciones con incentivos (TPA DDSI)",
       "isActive": true,
       "featured": true,
@@ -233,6 +269,11 @@
         "CSS"
       ],
       "links": [
+        {
+          "label": "Ver la web",
+          "url": "https://mi-portfolio-js.vercel.app",
+          "type": "live"
+        },
         {
           "label": "Ver código",
           "url": "https://github.com/mmercedesotero/MiPortfolio-js",
