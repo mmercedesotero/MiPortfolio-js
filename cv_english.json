@@ -5,7 +5,7 @@
     "image": "/IMG_7596.jpeg",
     "email": "mmercedesotero05@gmail.com",
     "phone": "+541123299056",
-    "url": "https://mmercedesotero.github.io/",
+    "url": "https://mi-portfolio-js.vercel.app",
     "summary": "I am a third-year Information Systems Engineering student at UTN, with a strong background in computer science and a deep interest in software analysis, design, and development. I am passionate about understanding problems from a comprehensive perspective, analyzing requirements, and contributing to the creation of technology solutions that generate real value. In addition to programming, I particularly enjoy the stages of system modeling, software architecture, and system design.",
     "location": {
       "address": "Buenos Aires",
@@ -186,6 +186,42 @@
       ]
     },
     {
+      "name": "Tierra Calma · Skincare website",
+      "isActive": false,
+      "description": "Personal project with a fictional brand: natural skincare site with interactive ingredients, a routine builder by skin type and an FAQ. Mobile friendly.",
+      "highlights": [
+        "Astro",
+        "TypeScript",
+        "CSS",
+        "Responsive"
+      ],
+      "links": [
+        {
+          "label": "View the website",
+          "url": "https://pagina-cosmetica.vercel.app",
+          "type": "live"
+        }
+      ]
+    },
+    {
+      "name": "Estudio Vano · Architecture & interior design website",
+      "isActive": false,
+      "description": "Personal project with a fictional studio: project gallery filtered by type and material, a detail sheet for each work and contact. Mobile friendly.",
+      "highlights": [
+        "Astro",
+        "TypeScript",
+        "CSS",
+        "Responsive"
+      ],
+      "links": [
+        {
+          "label": "View the website",
+          "url": "https://pagina-arquitectura-interiorismo.vercel.app",
+          "type": "live"
+        }
+      ]
+    },
+    {
       "name": "Donations platform with incentives (DDSI final project)",
       "isActive": true,
       "featured": true,
@@ -233,6 +269,11 @@
         "CSS"
       ],
       "links": [
+        {
+          "label": "View the website",
+          "url": "https://mi-portfolio-js.vercel.app",
+          "type": "live"
+        },
         {
           "label": "View source code",
           "url": "https://github.com/mmercedesotero/MiPortfolio-js",
