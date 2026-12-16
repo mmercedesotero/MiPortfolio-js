@@ -154,6 +154,25 @@
   ],
   "projects": [
     {
+      "name": "Altos de las Jarillas · Proyecto vendido",
+      "isActive": false,
+      "featured": true,
+      "description": "Proyecto real que vendí a un cliente: web de departamentos en alquiler en San Antonio de Arredondo, Córdoba, con visor de fotos, video, mapa, opiniones y contacto por WhatsApp. Adaptada a celular.",
+      "highlights": [
+        "Astro",
+        "Leaflet",
+        "CSS",
+        "Responsive"
+      ],
+      "links": [
+        {
+          "label": "Ver la web",
+          "url": "https://altoslasjarillas.vercel.app",
+          "type": "live"
+        }
+      ]
+    },
+    {
       "name": "AI Ticket It",
       "isActive": false,
       "featured": true,

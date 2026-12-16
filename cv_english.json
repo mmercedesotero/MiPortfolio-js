@@ -154,6 +154,25 @@
   ],
   "projects": [
     {
+      "name": "Altos de las Jarillas · Sold to a client",
+      "isActive": false,
+      "featured": true,
+      "description": "Real project I sold to a client: website for rental apartments in San Antonio de Arredondo, Córdoba (Argentina), with a photo viewer, video, map, reviews and WhatsApp contact. Mobile friendly.",
+      "highlights": [
+        "Astro",
+        "Leaflet",
+        "CSS",
+        "Responsive"
+      ],
+      "links": [
+        {
+          "label": "View the website",
+          "url": "https://altoslasjarillas.vercel.app",
+          "type": "live"
+        }
+      ]
+    },
+    {
       "name": "AI Ticket It",
       "isActive": false,
       "featured": true,
