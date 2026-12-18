@@ -242,9 +242,9 @@
     },
     {
       "name": "Donations platform with incentives (DDSI final project)",
-      "isActive": true,
+      "isActive": false,
       "featured": true,
-      "description": "Group year-long project for Information Systems Design (9 members). A goods-donation platform with gamification, notifications and logistics, built as four Spring Boot microservices, each with its own MySQL database, asynchronous integration through RabbitMQ, n8n workflows and everything orchestrated with Docker Compose. Includes UML modeling and design patterns.",
+      "description": "Group year-long project for Information Systems Design (9 members). A goods-donation platform with gamification, notifications and logistics, built as four Spring Boot microservices, each with its own MySQL database, asynchronous integration through RabbitMQ, n8n workflows and everything orchestrated with Docker Compose. Includes UML modeling and design patterns. Completed and passed.",
       "highlights": [
         "Java",
         "Spring Boot",
@@ -254,6 +254,11 @@
         "UML"
       ],
       "links": [
+        {
+          "label": "View the website",
+          "url": "https://tpa.donatrk.duckdns.org/",
+          "type": "live"
+        },
         {
           "label": "View source code",
           "url": "https://github.com/mmercedesotero/TPA-G3-DDS-2026",
