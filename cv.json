@@ -242,9 +242,9 @@
     },
     {
       "name": "Plataforma de donaciones con incentivos (TPA DDSI)",
-      "isActive": true,
+      "isActive": false,
       "featured": true,
-      "description": "Trabajo práctico anual grupal de Diseño de Sistemas de Información (9 integrantes). Plataforma de donaciones de bienes con gamificación, notificaciones y logística, resuelta con cuatro microservicios Spring Boot, cada uno con su propia base MySQL, integración asíncrona por RabbitMQ, workflows con n8n y todo orquestado con Docker Compose. Incluye modelado UML y patrones de diseño.",
+      "description": "Trabajo práctico anual grupal de Diseño de Sistemas de Información (9 integrantes). Plataforma de donaciones de bienes con gamificación, notificaciones y logística, resuelta con cuatro microservicios Spring Boot, cada uno con su propia base MySQL, integración asíncrona por RabbitMQ, workflows con n8n y todo orquestado con Docker Compose. Incluye modelado UML y patrones de diseño. Proyecto terminado y aprobado.",
       "highlights": [
         "Java",
         "Spring Boot",
@@ -254,6 +254,11 @@
         "UML"
       ],
       "links": [
+        {
+          "label": "Ver la web",
+          "url": "https://tpa.donatrk.duckdns.org/",
+          "type": "live"
+        },
         {
           "label": "Ver código",
           "url": "https://github.com/mmercedesotero/TPA-G3-DDS-2026",
